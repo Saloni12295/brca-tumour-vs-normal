@@ -37,4 +37,4 @@ This shows which genes differ, not which ones cause cancer. I used only 20 patie
 
 The script downloads the count files if they are missing.
 
-I took help from an AI assistant for the code and wording.
+I took help from an AI assistant for the code.
